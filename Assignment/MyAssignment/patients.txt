@@ -8,5 +8,5 @@
 84756,Christopher Lee,8080 Spruce Way,christopher.lee@email.com,555-0208
 65432,Michelle Clark,9090 Aspen Circle,michelle.clark@email.com,555-0209
 92817,Daniel Lewis,1212 Poplar Street,daniel.lewis@email.com,555-0210
-41390,qian jun,1234 street melbourn melbourn,jun@bi.no,1234529875,q q,q q, q, q,q,q
-78418,1 1,1 1, 1, 1,1,1
+41390,qian jun,1234 street melbourn melbourn,jun@bi.no,1234529875
+

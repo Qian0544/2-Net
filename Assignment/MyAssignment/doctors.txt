@@ -12,5 +12,3 @@
 78101,Dr Jackson Md,2007 Hope Street Hope City Hope state,jackson@bi.no,1234579618,
 Dr. test test,t y, t, t,tes,test
 
-97123,Dr. 1 1,1 1, 1, 1,1,1
-22371,Dr. 1 1,1 1, 1, 1,1,1
