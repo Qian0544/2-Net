@@ -1,0 +1,14 @@
+/Users/zhaoqian/202508/2-Net/Assignment/MyAssignment/bin/Debug/net9.0/MyAssignment
+/Users/zhaoqian/202508/2-Net/Assignment/MyAssignment/bin/Debug/net9.0/MyAssignment.deps.json
+/Users/zhaoqian/202508/2-Net/Assignment/MyAssignment/bin/Debug/net9.0/MyAssignment.runtimeconfig.json
+/Users/zhaoqian/202508/2-Net/Assignment/MyAssignment/bin/Debug/net9.0/MyAssignment.dll
+/Users/zhaoqian/202508/2-Net/Assignment/MyAssignment/bin/Debug/net9.0/MyAssignment.pdb
+/Users/zhaoqian/202508/2-Net/Assignment/MyAssignment/obj/Debug/net9.0/MyAssignment.GeneratedMSBuildEditorConfig.editorconfig
+/Users/zhaoqian/202508/2-Net/Assignment/MyAssignment/obj/Debug/net9.0/MyAssignment.AssemblyInfoInputs.cache
+/Users/zhaoqian/202508/2-Net/Assignment/MyAssignment/obj/Debug/net9.0/MyAssignment.AssemblyInfo.cs
+/Users/zhaoqian/202508/2-Net/Assignment/MyAssignment/obj/Debug/net9.0/MyAssignment.csproj.CoreCompileInputs.cache
+/Users/zhaoqian/202508/2-Net/Assignment/MyAssignment/obj/Debug/net9.0/MyAssignment.dll
+/Users/zhaoqian/202508/2-Net/Assignment/MyAssignment/obj/Debug/net9.0/refint/MyAssignment.dll
+/Users/zhaoqian/202508/2-Net/Assignment/MyAssignment/obj/Debug/net9.0/MyAssignment.pdb
+/Users/zhaoqian/202508/2-Net/Assignment/MyAssignment/obj/Debug/net9.0/MyAssignment.genruntimeconfig.cache
+/Users/zhaoqian/202508/2-Net/Assignment/MyAssignment/obj/Debug/net9.0/ref/MyAssignment.dll
