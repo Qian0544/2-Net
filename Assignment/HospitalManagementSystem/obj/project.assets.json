@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/Users/zhaoqian/202508/2-Net/Assignment/MyAssignment/MyAssignment.csproj",
+      "projectUniqueName": "/Users/zhaoqian/202508/2-Net/Assignment/HospitalManagementSystem/MyAssignment.csproj",
       "projectName": "MyAssignment",
-      "projectPath": "/Users/zhaoqian/202508/2-Net/Assignment/MyAssignment/MyAssignment.csproj",
+      "projectPath": "/Users/zhaoqian/202508/2-Net/Assignment/HospitalManagementSystem/MyAssignment.csproj",
       "packagesPath": "/Users/zhaoqian/.nuget/packages/",
-      "outputPath": "/Users/zhaoqian/202508/2-Net/Assignment/MyAssignment/obj/",
+      "outputPath": "/Users/zhaoqian/202508/2-Net/Assignment/HospitalManagementSystem/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "/Users/zhaoqian/.nuget/NuGet/NuGet.Config"

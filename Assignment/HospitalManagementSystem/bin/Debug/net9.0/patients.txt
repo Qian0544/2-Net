@@ -1,0 +1,12 @@
+98765,Lisa Anderson,1010 Oak Street,lisa.anderson@email.com,555-0201
+54321,Robert Taylor,2020 Pine Avenue,robert.taylor@email.com,555-0202
+87654,Karen Wilson,3030 Maple Drive,karen.wilson@email.com,555-0203
+13579,Thomas Moore,4040 Elm Street,thomas.moore@email.com,555-0204
+24680,Jennifer Davis,5050 Cedar Lane,jennifer.davis@email.com,555-0205
+19283,Mark Miller,6060 Birch Road,mark.miller@email.com,555-0206
+73829,Amanda White,7070 Willow Court,amanda.white@email.com,555-0207
+84756,Christopher Lee,8080 Spruce Way,christopher.lee@email.com,555-0208
+65432,Michelle Clark,9090 Aspen Circle,michelle.clark@email.com,555-0209
+92817,Daniel Lewis,1212 Poplar Street,daniel.lewis@email.com,555-0210
+41390,qian jun,1234 street melbourn melbourn,jun@bi.no,1234529875
+

@@ -6,6 +6,7 @@ using System;
 using System.IO;
 using System.Collections.Generic;
 
+
 // Structure to store appointment information between doctors and patients
 // Used throughout the application to track and display appointment details
 public struct AppointInfo
@@ -166,9 +167,8 @@ public class Patient : User, IDisposable
             Console.WriteLine("2. List my doctor details");
             Console.WriteLine("3. List all appointments");
             Console.WriteLine("4. Book appointment");
-            Console.WriteLine("5. Run Garbage Collection Demo");
-            Console.WriteLine("6. Exit to login");
-            Console.WriteLine("7. Exit System");
+            Console.WriteLine("5. Exit to login");
+            Console.WriteLine("6. Exit System");
 
             string choice = Console.ReadLine() ?? " ";
             switch (choice)
@@ -186,17 +186,10 @@ public class Patient : User, IDisposable
                     BookAppointment();
                     break;
                 case "5":
-                    // Run the garbage collection demonstration separately
-                    Program.DisplayHeader("Garbage Collection Demo");
-                    DemonstrateGarbageCollection();
-                    Console.WriteLine("Press any key to return to menu...");
-                    Console.ReadKey();
-                    break;
-                case "6":
                     Logout();
                     running = false;
                     break;
-                case "7":
+                case "6":
                     Exit();
                     break;
                 default:
@@ -224,30 +217,8 @@ public class Patient : User, IDisposable
         
         Console.ReadKey();
     }
-    
-    // Educational method showing memory allocation and garbage collection in action
-    public void DemonstrateGarbageCollection()
-    {
-        Console.WriteLine("\n--- Garbage Collection Demonstration ---");
-        
-        Console.WriteLine($"Memory before allocation: {GC.GetTotalMemory(false):N0} bytes");
-        
-        Console.WriteLine("Allocating memory...");
-        byte[] largeArray = new byte[10000000]; // 10MB array
-        
-        Console.WriteLine($"Memory after allocation: {GC.GetTotalMemory(false):N0} bytes");
-        
-        largeArray = null; // Make eligible for garbage collection
-        
-        // Force garbage collection
-        Console.WriteLine("Forcing garbage collection...");
-        GC.Collect();
-        GC.WaitForPendingFinalizers();
-        
-        // Display memory after garbage collection
-        Console.WriteLine($"Memory after collection: {GC.GetTotalMemory(true):N0} bytes");
-        Console.WriteLine("--- End of Demonstration ---\n");
-    }
+ 
+ 
 
     // Displays information about the patient's assigned doctor
     public void ShowDoctorDetails()
